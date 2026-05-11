@@ -4,19 +4,26 @@ import { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Maximize2, X } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
+
 
 const photos = [
   { id: 1, category: "Facility", src: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop", alt: "Tanaka Nursing Home Main Entrance" },
-  { id: 2, category: "Medical Equipment", src: "https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop", alt: "Modern Inpatient Ward" },
-  { id: 3, category: "Staff", src: "https://images.unsplash.com/photo-1559839734-2b71f1536753?q=80&w=2070&auto=format&fit=crop", alt: "Our Clinical Team" },
-  { id: 4, category: "Facility", src: "https://images.unsplash.com/photo-1512678080530-7760d81faba6?q=80&w=2070&auto=format&fit=crop", alt: "Modern Reception Area" },
-  { id: 5, category: "Medical Equipment", src: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?q=80&w=2070&auto=format&fit=crop", alt: "Advanced Diagnostic Lab" },
-  { id: 6, category: "Community Outreach", src: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2070&auto=format&fit=crop", alt: "Medical Camp 2024" },
-  { id: 7, category: "Facility", src: "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=2070&auto=format&fit=crop", alt: "Surgical Theatre" },
-  { id: 8, category: "Staff", src: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=2070&auto=format&fit=crop", alt: "Dr. Tanaka in consultation" }
+  { id: 2, category: "Facility", src: "https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop", alt: "Modern Patient Ward" },
+  { id: 3, category: "Medical Equipment", src: "https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop", alt: "Advanced Diagnostic Imaging" },
+  { id: 4, category: "Staff", src: "https://images.unsplash.com/photo-1559839734-2b71f1536753?q=80&w=2070&auto=format&fit=crop", alt: "Our Clinical Team" },
+  { id: 5, category: "Medical Equipment", src: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?q=80&w=2070&auto=format&fit=crop", alt: "Advanced Laboratory Services" },
+  { id: 6, category: "Facility", src: "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=2070&auto=format&fit=crop", alt: "Surgical Theatre" },
+  { id: 7, category: "Medical Equipment", src: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop", alt: "Specialized Medical Tools" },
+  { id: 8, category: "Staff", src: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=2070&auto=format&fit=crop", alt: "Nursing Staff in Action" },
+  { id: 9, category: "Facility", src: "https://images.unsplash.com/photo-1538108149393-fdfd81895907?q=80&w=2028&auto=format&fit=crop", alt: "Hospital Hallway" },
+  { id: 10, category: "Community Outreach", src: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2070&auto=format&fit=crop", alt: "Medical Outreach 2024" },
+  { id: 11, category: "Medical Equipment", src: "https://images.unsplash.com/photo-1586773860418-d37222d8fce2?q=80&w=2070&auto=format&fit=crop", alt: "Pathology Analysis" },
+  { id: 12, category: "Staff", src: "https://images.unsplash.com/photo-1527613463796-c3f5811ee9f5?q=80&w=2070&auto=format&fit=crop", alt: "Clinical Consultation" }
 ];
 
 const categories = ["All", "Facility", "Medical Equipment", "Staff", "Community Outreach"];
+
 
 export default function GalleryPage() {
   const [filter, setFilter] = useState("All");
@@ -28,14 +35,12 @@ export default function GalleryPage() {
 
   return (
     <div className="pt-24">
-      <section className="bg-primary py-32 text-white">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <h1 className="text-5xl md:text-7xl font-playfair mb-8">Facility Gallery</h1>
-          <p className="text-white/70 text-xl max-w-2xl leading-relaxed">
-            Take a virtual tour of Tanaka Nursing Home, our modern clinical facilities, and our dedicated team in action.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        label="Facility Tour"
+        title="Facility Gallery"
+        subtitle="Take a virtual tour of Tanaka Nursing Home — our modern clinical facilities and dedicated team in action."
+        image="https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1920&auto=format&fit=crop"
+      />
 
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">

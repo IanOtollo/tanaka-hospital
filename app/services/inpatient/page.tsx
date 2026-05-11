@@ -3,27 +3,27 @@ import ServicePageTemplate from "@/components/services/ServicePageTemplate";
 export default function InpatientPage() {
   return (
     <ServicePageTemplate
-      title="Inpatient Services"
-      description="Our Inpatient Department provides high-quality clinical care for patients who require hospitalization. With a capacity of over 100 beds, including general wards and private rooms, we offer a healing environment supported by 24/7 nursing and medical supervision. Our clinical teams work collaboratively to monitor progress and provide comprehensive treatment plans for a wide range of medical conditions."
+      title="Inpatient Wards & Admission"
+      description="Our Inpatient Department serves as the core of our clinical recovery operations. Boasting over 100 beds spread across general wards, semi-private, and private en-suite rooms, we offer a tranquil, healing environment. Round-the-clock nursing care, coupled with daily consultant rounds, ensures that admitted patients receive continuous, specialized medical attention until they are ready for discharge."
       conditions={[
-        "Post-surgical recovery",
-        "Management of chronic illness flares",
-        "Severe infection treatment",
-        "Critical care monitoring",
-        "Maternal and neonatal care"
+        "Post-operative surgical recovery",
+        "Acute medical emergencies requiring admission",
+        "Intravenous (IV) antibiotic therapies",
+        "Management of severe chronic disease flares",
+        "Maternal and neonatal post-delivery care"
       ]}
       expectations={[
-        "24/7 Professional nursing care",
-        "Daily rounds by consultant doctors",
-        "Personalized nutritional meal plans",
-        "Continuous monitoring of vital signs"
+        "24/7 dedicated nursing and bedside monitoring",
+        "Daily clinical rounds by specialist doctors",
+        "Nutritionally balanced, in-house dietary plans",
+        "Strict infection control and hygiene protocols"
       ]}
       equipment={[
-        "Patient Monitoring Systems",
-        "Adjustable Hospital Beds",
-        "Oxygen Delivery Systems"
+        "Continuous Multi-parameter Vital Monitors",
+        "Ergonomic, Adjustable Hospital Beds",
+        "Centralized Oxygen Delivery Systems"
       ]}
-      image="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop"
+      image="https://images.unsplash.com/photo-1538108149393-fbbd81895907?q=80&w=2070&auto=format&fit=crop"
     />
   );
 }

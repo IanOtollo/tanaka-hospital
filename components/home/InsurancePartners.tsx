@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 const partners = [
-  "NHIF", "Jubilee Insurance", "AAR Insurance", "APA Insurance", 
+  "SHA/SHIF", "Jubilee Insurance", "AAR Insurance", "APA Insurance", 
   "Britam", "Old Mutual", "CIC Group", "Madison Insurance",
   "PACIS", "First Assurance", "GA Insurance", "Heritage Insurance"
 ];

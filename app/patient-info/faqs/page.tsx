@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import PageHeader from "@/components/layout/PageHeader";
 
 const faqs = [
   {
@@ -22,7 +23,7 @@ const faqs = [
   {
     category: "Insurance",
     questions: [
-      { q: "Do you accept NHIF?", a: "Yes, we are a Level 4 accredited facility and accept NHIF for outpatient, inpatient, maternity (Linda Mama), and specialized services like dialysis." },
+      { q: "Do you accept SHA/SHIF?", a: "Yes, we are a fully accredited facility under Kenya's Social Health Authority (SHA/SHIF), which replaced NHIF in 2024. We accept SHA coverage for outpatient, inpatient, maternity (Linda Mama), and specialized services including dialysis." },
       { q: "Which private insurance providers do you work with?", a: "We work with all major insurers including Jubilee, AAR, APA, Britam, Old Mutual, CIC, and Madison Insurance." }
     ]
   }
@@ -37,14 +38,15 @@ export default function FAQPage() {
 
   return (
     <div className="pt-24">
-      <section className="bg-white py-32">
+      <PageHeader
+        label="Support"
+        title="Frequently Asked Questions"
+        subtitle="Find quick answers to common questions about our services, policies, and patient care."
+        image="https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1920&auto=format&fit=crop"
+      />
+
+      <section className="bg-white py-20">
         <div className="max-w-4xl mx-auto px-4 md:px-8">
-          <div className="text-center mb-24">
-            <h1 className="text-5xl font-playfair text-near-black mb-6">Frequently Asked Questions</h1>
-            <p className="text-near-black/60 text-lg">
-              Find quick answers to common questions about our services, policies, and patient care.
-            </p>
-          </div>
 
           <div className="space-y-16">
             {faqs.map((cat) => (

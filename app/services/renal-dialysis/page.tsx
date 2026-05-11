@@ -4,26 +4,26 @@ export default function RenalDialysisPage() {
   return (
     <ServicePageTemplate
       title="Renal Dialysis Unit"
-      description="Our specialized Renal Unit provides life-sustaining dialysis treatment for patients with chronic kidney disease and acute renal failure. We offer a comfortable and supportive environment, with modern dialysis machines and a team of nephrology-trained nurses and consultants."
+      description="The specialized Renal Unit at Tanaka Nursing Home offers life-sustaining hemodialysis treatment for patients dealing with acute renal failure and end-stage chronic kidney disease (CKD). Operating under stringent SHA/SHIF accreditation, our state-of-the-art facility provides a comfortable, sterile, and highly supportive environment for consistent renal care."
       conditions={[
-        "Chronic Kidney Disease (CKD)",
+        "Chronic Kidney Disease (CKD) management",
         "End-Stage Renal Disease (ESRD)",
-        "Acute Kidney Injury",
-        "Fluid and electrolyte management",
-        "Pre-transplant care"
+        "Acute Kidney Injury (AKI) interventions",
+        "Fluid overload and electrolyte imbalances",
+        "Pre-transplant and post-transplant monitoring"
       ]}
       expectations={[
-        "Scheduled dialysis sessions",
-        "Continuous vital sign monitoring",
-        "Nutritional counseling for renal diet",
-        "Collaboration with nephrologists"
+        "Pre-scheduled, structured dialysis sessions",
+        "Continuous multi-parameter vital sign monitoring",
+        "Personalized nutritional counseling for renal diets",
+        "Direct collaboration with consulting nephrologists"
       ]}
       equipment={[
-        "Modern Dialysis Machines",
-        "Advanced Water Purification System",
-        "Emergency Backup Power"
+        "High-Efficiency Hemodialysis Machines",
+        "Advanced Reverse Osmosis Water Purification",
+        "Automated Emergency Power Backup"
       ]}
-      image="https://images.unsplash.com/photo-1579154235884-331505f56284?q=80&w=2070&auto=format&fit=crop"
+      image="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2070&auto=format&fit=crop"
     />
   );
 }

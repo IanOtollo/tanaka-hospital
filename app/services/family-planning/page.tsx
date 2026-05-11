@@ -4,26 +4,26 @@ export default function FamilyPlanningPage() {
   return (
     <ServicePageTemplate
       title="Family Planning"
-      description="Our family planning clinic provides confidential and comprehensive reproductive health services. We offer a wide range of contraceptive methods and professional counseling to help individuals and couples make informed decisions about their reproductive future."
+      description="Tanaka Nursing Home provides confidential, non-judgmental, and comprehensive family planning services. We offer a full spectrum of modern contraceptive methods tailored to individual health profiles and family goals. Our dedicated counselors ensure you have accurate information to make the best reproductive health decisions for your future."
       conditions={[
-        "Contraceptive counseling",
-        "Birth control methods",
-        "Reproductive health education",
-        "Pre-conception counseling",
-        "Fertility awareness"
+        "Personalized contraceptive counseling",
+        "Insertion & removal of implants and IUDs",
+        "Injectables, oral pills, and barrier methods",
+        "Pre-conception health evaluations",
+        "Fertility awareness and counseling"
       ]}
       expectations={[
-        "Strict confidentiality",
-        "Comprehensive method overview",
-        "Professional medical insertion",
-        "Follow-up and side effect management"
+        "Absolute privacy and strict confidentiality",
+        "Comprehensive side-effect management",
+        "Professional medical insertion by specialists",
+        "Supportive, stigma-free environment"
       ]}
       equipment={[
-        "Contraceptive Supplies",
-        "Insertion & Removal Kits",
-        "Educational Materials"
+        "WHO-Approved Contraceptive Supplies",
+        "Sterile Insertion & Removal Kits",
+        "Private Counseling Suites"
       ]}
-      image="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop"
+      image="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop"
     />
   );
 }

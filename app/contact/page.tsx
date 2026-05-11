@@ -1,18 +1,18 @@
 "use client";
 
+import Image from "next/image";
 import { Mail, Phone, MapPin, Clock, Send } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
 
 export default function ContactPage() {
   return (
     <div className="pt-24">
-      <section className="bg-primary py-32 text-white">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <h1 className="text-5xl md:text-7xl font-playfair mb-8">Contact Us</h1>
-          <p className="text-white/70 text-xl max-w-2xl leading-relaxed">
-            We are here to assist you. Reach out to us for inquiries, feedback, or general information.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        label="Get in Touch"
+        title="Contact Us"
+        subtitle="We are here to assist you. Reach out to us for inquiries, feedback, or general information."
+        image="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=1920&auto=format&fit=crop"
+      />
 
       <section className="py-32 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
@@ -67,15 +67,27 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Map Placeholder */}
-              <div className="aspect-square bg-secondary relative overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
-                <div className="absolute inset-0 flex items-center justify-center text-center p-8">
-                  <div className="space-y-4">
-                    <MapPin className="w-10 h-10 text-primary/20 mx-auto" />
-                    <p className="text-[10px] uppercase tracking-widest font-bold text-near-black/40">Google Map Integration</p>
-                  </div>
+              {/* Real Map Integration */}
+              <div className="relative">
+                <div className="aspect-square bg-secondary relative overflow-hidden rounded-sm border border-gray-100 shadow-sm group">
+                  <iframe 
+                    width="100%" 
+                    height="100%" 
+                    style={{ border: 0 }} 
+                    loading="lazy" 
+                    allowFullScreen 
+                    src="https://maps.google.com/maps?q=Tanaka%20Nursing%20Home%20Busia%20Kenya&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    className="grayscale group-hover:grayscale-0 transition-all duration-700"
+                  ></iframe>
                 </div>
-                {/* Real iframe would go here */}
+                <a 
+                  href="https://www.google.com/maps/dir/?api=1&destination=Tanaka+Nursing+Home,+Busia,+Kenya" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="mt-4 w-full bg-primary text-white py-4 text-xs font-bold uppercase tracking-widest hover:bg-primary/90 transition-all flex items-center justify-center gap-2 rounded-sm"
+                >
+                  <MapPin className="w-4 h-4" /> Get Directions
+                </a>
               </div>
             </div>
 

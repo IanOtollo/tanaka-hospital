@@ -1,19 +1,19 @@
+import PageHeader from "@/components/layout/PageHeader";
+
 export default function PatientRightsPage() {
   return (
     <div className="pt-24">
-      <section className="bg-white py-32">
+      <PageHeader
+        label="Ethics & Compliance"
+        title="Patient Rights & Responsibilities"
+        subtitle="At Tanaka Nursing Home, we believe that the best clinical outcomes are achieved when patients and healthcare providers work together."
+        image="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=1920&auto=format&fit=crop"
+      />
+
+      <section className="bg-white py-20">
         <div className="max-w-4xl mx-auto px-4 md:px-8">
-          <div className="flex items-center gap-2 text-primary mb-6">
-            <div className="w-10 h-[1px] bg-primary" />
-            <span className="uppercase tracking-[0.2em] text-xs font-bold">ETHICS & COMPLIANCE</span>
-          </div>
-          <h1 className="text-5xl md:text-6xl font-playfair text-near-black mb-12">Patient Rights & Responsibilities</h1>
           
           <div className="prose prose-lg prose-serif text-near-black/70 max-w-none space-y-12">
-            <p className="text-xl leading-relaxed text-near-black font-medium">
-              At Tanaka Nursing Home, we believe that the best clinical outcomes are achieved when patients and healthcare providers work together in a spirit of mutual respect and cooperation.
-            </p>
-
             <div>
               <h2 className="text-3xl font-playfair font-bold text-near-black mb-8 border-b border-gray-100 pb-4">Your Rights</h2>
               <ul className="space-y-6">

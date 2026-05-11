@@ -3,27 +3,27 @@ import ServicePageTemplate from "@/components/services/ServicePageTemplate";
 export default function MortuaryPage() {
   return (
     <ServicePageTemplate
-      title="Mortuary Services"
-      description="Tanaka Nursing Home provides respectful and professional mortuary services. We understand the sensitivity of these moments and are committed to providing dignified care, preservation, and support to families during their time of loss."
+      title="Mortuary & Funeral Home Services"
+      description="Tanaka Nursing Home offers compassionate, respectful, and highly professional mortuary services. We understand the profound sensitivity of bereavement and are dedicated to providing dignified body preservation, secure storage, and supportive arrangements for grieving families during their most difficult times."
       conditions={[
-        "Professional preservation",
-        "Dignified handling",
-        "Body preparation",
-        "Viewing arrangements",
-        "Transportation coordination"
+        "Modern cold-room body preservation",
+        "Professional embalming and grooming",
+        "Post-mortem coordination (upon request)",
+        "Secure, climate-controlled storage",
+        "Funeral transport and hearse coordination"
       ]}
       expectations={[
-        "Respectful and empathetic staff",
-        "Hygienic and modern facility",
-        "Clear documentation support",
-        "Privacy and support for families"
+        "Maximum dignity and respect for the deceased",
+        "Empathetic, discreet staff assistance",
+        "Hygienic, odor-free, and well-maintained facility",
+        "Assistance with necessary legal documentation"
       ]}
       equipment={[
-        "Climate-Controlled Cabinets",
-        "Professional Embalming Tools",
-        "Viewing Suite"
+        "Advanced Climate-Controlled Cold Cabinets",
+        "Professional Embalming Station",
+        "Private Family Viewing Suite"
       ]}
-      image="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop"
+      image="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2070&auto=format&fit=crop"
     />
   );
 }

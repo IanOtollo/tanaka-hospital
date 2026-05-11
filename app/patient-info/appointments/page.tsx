@@ -6,6 +6,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { Calendar, Clock, User, Phone, Mail, FileText, CheckCircle2, Stethoscope } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import PageHeader from "@/components/layout/PageHeader";
 
 const formSchema = z.object({
   fullName: z.string().min(3, "Full name is required"),
@@ -35,12 +36,14 @@ export default function AppointmentPage() {
 
   return (
     <div className="pt-24 min-h-screen bg-secondary/30">
-      <section className="max-w-4xl mx-auto px-4 md:px-8 py-20">
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-playfair font-bold text-near-black mb-4">Book an Appointment</h1>
-          <p className="text-near-black/60">Fill out the form below and our team will contact you to confirm your visit.</p>
-        </div>
+      <PageHeader
+        label="Scheduling"
+        title="Book an Appointment"
+        subtitle="Fill out the form below and our team will contact you to confirm your visit."
+        image="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?q=80&w=1920&auto=format&fit=crop"
+      />
 
+      <section className="max-w-4xl mx-auto px-4 md:px-8 py-20">
         <div className="bg-white p-8 md:p-12 shadow-2xl shadow-primary/5 border border-gray-100 rounded-sm relative overflow-hidden">
           <AnimatePresence mode="wait">
             {!isSubmitted ? (

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Activity, Beaker, Baby, Pill, Heart, Eye, Microscope } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
 
 const services = [
   { name: "Outpatient Services", icon: Activity, href: "/services/outpatient" },
@@ -21,14 +22,12 @@ const services = [
 export default function ServicesPage() {
   return (
     <div className="pt-24">
-      <section className="bg-primary py-32 text-white text-center">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <h1 className="text-5xl md:text-7xl font-playfair mb-8">Medical Services & Specialties</h1>
-          <p className="text-white/70 text-xl max-w-2xl mx-auto leading-relaxed">
-            Providing a comprehensive range of healthcare services with advanced technology and expert medical professionals.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        label="Our Departments"
+        title="Medical Services & Specialties"
+        subtitle="A comprehensive range of healthcare services delivered with advanced technology and expert medical professionals."
+        image="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=1920&auto=format&fit=crop"
+      />
 
       <section className="py-32 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">

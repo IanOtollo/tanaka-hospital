@@ -7,7 +7,7 @@ const accreditations = [
     icon: Award
   },
   {
-    title: "NHIF Fully Accredited",
+    title: "SHA/SHIF Accredited",
     body: "Partnered with the National Hospital Insurance Fund for both outpatient and inpatient care, including specialized surgery and renal dialysis schemes.",
     icon: Landmark
   },
@@ -59,7 +59,7 @@ export default function AccreditationPage() {
               We are accredited and partner with all major private and public insurance schemes in Kenya, facilitating seamless cashless services for our patients.
             </p>
             <div className="flex flex-wrap justify-center gap-x-12 gap-y-6 opacity-40">
-              {["NHIF", "Jubilee", "AAR", "APA", "Britam", "CIC", "Madison"].map((p, i) => (
+              {["SHA/SHIF", "Jubilee", "AAR", "APA", "Britam", "CIC", "Madison"].map((p, i) => (
                 <span key={i} className="font-bold text-sm uppercase tracking-[0.2em]">{p}</span>
               ))}
             </div>

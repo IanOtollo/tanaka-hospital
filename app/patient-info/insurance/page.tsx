@@ -1,7 +1,8 @@
 import { ShieldCheck, CreditCard, Landmark, Phone } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
 
 const insuranceProviders = [
-  { name: "NHIF", type: "Public", detail: "Comprehensive coverage for inpatient and outpatient services." },
+  { name: "SHA / SHIF", type: "Public", detail: "Social Health Authority — Kenya's universal health coverage scheme (mandatory for formal sector, voluntary for informal workers)." },
   { name: "Jubilee Insurance", type: "Private", detail: "Tier 1 partnership for direct billing and cashless services." },
   { name: "AAR Insurance", type: "Private", detail: "Full outpatient and inpatient coverage accepted." },
   { name: "APA Insurance", type: "Private", detail: "Accepted across all major specialties and diagnostics." },
@@ -14,17 +15,17 @@ const insuranceProviders = [
 export default function InsurancePage() {
   return (
     <div className="pt-24">
-      <section className="bg-white py-32">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <div className="max-w-3xl mb-24">
-            <h1 className="text-5xl font-playfair text-near-black mb-8">Insurance & Payment Options</h1>
-            <p className="text-near-black/60 text-lg leading-relaxed">
-              We aim to make quality healthcare accessible to all. We partner with the National Hospital Insurance Fund (NHIF) and a wide array of private insurers to provide seamless care.
-            </p>
-          </div>
+      <PageHeader
+        label="Billing & Coverage"
+        title="Insurance & Payment Options"
+        subtitle="We partner with Kenya's Social Health Authority (SHA) and major private insurers to make quality care accessible to all."
+        image="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1920&auto=format&fit=crop"
+      />
 
+      <section className="bg-white py-20">
+        <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="grid lg:grid-cols-2 gap-20">
-            {/* NHIF & Public Insurance */}
+            {/* SHA/SHIF Public Insurance */}
             <div className="space-y-12">
               <div className="bg-primary p-12 text-white rounded-sm relative overflow-hidden">
                 <Landmark className="absolute -right-10 -top-10 w-64 h-64 text-white/5" />
@@ -32,17 +33,18 @@ export default function InsurancePage() {
                   <div className="w-12 h-12 bg-accent/20 flex items-center justify-center mb-8 rounded-sm">
                     <ShieldCheck className="w-6 h-6 text-accent" />
                   </div>
-                  <h2 className="text-3xl font-playfair font-bold mb-6">NHIF Partnership</h2>
-                  <p className="text-white/70 mb-8 leading-relaxed">
-                    As a Level 4 accredited hospital, we are fully authorized to provide services under various NHIF schemes, including:
+                  <h2 className="text-3xl font-playfair font-bold mb-2">SHA / SHIF Accredited</h2>
+                  <p className="text-accent text-[10px] font-bold uppercase tracking-widest mb-6">Social Health Authority — Kenya</p>
+                  <p className="text-white/70 mb-8 leading-relaxed text-sm">
+                    We are a fully accredited facility under Kenya's Social Health Authority (SHA/SHIF), which replaced NHIF in 2024 as part of the Universal Health Coverage (UHC) initiative. Contributions are 2.75% of household income and cover a wide range of services.
                   </p>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm font-medium">
-                    <li>• Civil Servants Scheme</li>
-                    <li>• Managed Schemes</li>
-                    <li>• EduAfya Scheme</li>
-                    <li>• Linda Mama Program</li>
-                    <li>• Specialized Surgery</li>
+                    <li>• Inpatient & Outpatient</li>
+                    <li>• Maternity Care</li>
                     <li>• Renal Dialysis Package</li>
+                    <li>• Specialized Surgery</li>
+                    <li>• Civil Servants Scheme</li>
+                    <li>• Linda Mama Program</li>
                   </ul>
                 </div>
               </div>
@@ -69,14 +71,14 @@ export default function InsurancePage() {
 
             {/* Private Insurance List */}
             <div>
-              <h2 className="text-3xl font-playfair font-bold text-near-black mb-12">Private Insurance Partners</h2>
+              <h2 className="text-3xl font-playfair font-bold text-near-black mb-12">Insurance Partners</h2>
               <div className="grid grid-cols-1 gap-4">
                 {insuranceProviders.map((provider, i) => (
                   <div key={i} className="group p-8 border border-gray-100 hover:border-primary transition-all rounded-sm flex items-center justify-between">
                     <div>
                       <div className="flex items-center gap-3 mb-2">
                         <h4 className="font-bold text-near-black">{provider.name}</h4>
-                        <span className="text-[8px] uppercase tracking-widest font-black bg-gray-100 px-2 py-0.5 rounded-full text-gray-500">
+                        <span className={`text-[8px] uppercase tracking-widest font-black px-2 py-0.5 rounded-full ${provider.type === "Public" ? "bg-primary/10 text-primary" : "bg-gray-100 text-gray-500"}`}>
                           {provider.type}
                         </span>
                       </div>
@@ -88,7 +90,7 @@ export default function InsurancePage() {
                   </div>
                 ))}
               </div>
-              
+
               <div className="mt-12 flex items-center gap-4 p-8 bg-gray-50">
                 <Phone className="w-10 h-10 text-primary opacity-20" />
                 <p className="text-xs text-near-black/60">
@@ -102,3 +104,4 @@ export default function InsurancePage() {
     </div>
   );
 }
+

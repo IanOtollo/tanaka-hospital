@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Search, MapPin, Award, Clock, User } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
 
 const doctors = [
   {
@@ -40,14 +41,12 @@ const doctors = [
 export default function DoctorsPage() {
   return (
     <div className="pt-24">
-      <section className="bg-primary py-32 text-white">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <h1 className="text-5xl md:text-7xl font-playfair mb-8">Find a Doctor</h1>
-          <p className="text-white/70 text-xl max-w-2xl leading-relaxed">
-            Search our directory of highly qualified medical specialists and general practitioners.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        label="Medical Directory"
+        title="Find a Doctor"
+        subtitle="Search our directory of highly qualified medical specialists and general practitioners."
+        image="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?q=80&w=1920&auto=format&fit=crop"
+      />
 
       <section className="py-20 bg-white sticky top-[100px] z-40 border-b border-gray-100 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 md:px-8">

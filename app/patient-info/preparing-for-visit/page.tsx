@@ -1,16 +1,18 @@
 import { CheckCircle2, Clock, FileText, CreditCard } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
 
 export default function PreparingVisitPage() {
   return (
     <div className="pt-24">
-      <section className="bg-white py-32">
+      <PageHeader
+        label="Patient Guide"
+        title="Preparing for Your Visit"
+        subtitle="Use this guide to ensure you have everything ready for your appointment or admission for a stress-free experience."
+        image="https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1920&auto=format&fit=crop"
+      />
+
+      <section className="bg-white py-20">
         <div className="max-w-4xl mx-auto px-4 md:px-8">
-          <div className="mb-16">
-            <h1 className="text-5xl font-playfair text-near-black mb-8">Preparing for Your Visit</h1>
-            <p className="text-near-black/60 text-lg leading-relaxed">
-              We want your experience at Tanaka Nursing Home to be as stress-free as possible. Use this guide to ensure you have everything ready for your appointment or admission.
-            </p>
-          </div>
 
           <div className="space-y-20">
             {/* Step 1 */}

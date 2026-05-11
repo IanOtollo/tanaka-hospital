@@ -1,5 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, MapPin, Briefcase, Calendar, Search } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
+
 
 const jobs = [
   {
@@ -32,17 +35,16 @@ const jobs = [
   }
 ];
 
+
 export default function CareersPage() {
   return (
     <div className="pt-24">
-      <section className="bg-primary py-32 text-white">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <h1 className="text-5xl md:text-7xl font-playfair mb-8">Join Our Team</h1>
-          <p className="text-white/70 text-xl max-w-2xl leading-relaxed">
-            Be part of a 30-year legacy of clinical excellence. We are always looking for dedicated medical professionals to serve our community.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        label="Join Our Team"
+        title="Careers at Tanaka"
+        subtitle="Be part of a 30-year legacy of clinical excellence. We are looking for dedicated medical professionals who share our mission."
+        image="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1920&auto=format&fit=crop"
+      />
 
       <section className="py-32 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">

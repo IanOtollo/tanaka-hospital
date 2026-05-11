@@ -1,24 +1,18 @@
 import { Globe, MapPin, Bed, Phone, ShieldCheck } from "lucide-react";
 import Image from "next/image";
+import PageHeader from "@/components/layout/PageHeader";
 
 export default function InternationalPatientsPage() {
   return (
     <div className="pt-24">
-      <section className="bg-primary py-32 text-white relative overflow-hidden">
-        <Globe className="absolute -right-20 -bottom-20 w-96 h-96 text-white/5" />
-        <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
-          <div className="flex items-center gap-2 text-accent mb-6">
-            <div className="w-10 h-[1px] bg-accent" />
-            <span className="uppercase tracking-[0.2em] text-xs font-bold">CROSS-BORDER CARE</span>
-          </div>
-          <h1 className="text-5xl md:text-7xl font-playfair mb-8">International Patients</h1>
-          <p className="text-white/70 text-xl max-w-2xl leading-relaxed">
-            Located just minutes from the Busia border crossing, Tanaka Nursing Home is a preferred healthcare destination for patients from Uganda and across East Africa.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        label="Cross-Border Care"
+        title="International Patients"
+        subtitle="Located just minutes from the Busia border crossing, Tanaka Nursing Home is a preferred healthcare destination for patients from Uganda and across East Africa."
+        image="https://images.unsplash.com/photo-1527613463796-c3f5811ee9f5?q=80&w=1920&auto=format&fit=crop"
+      />
 
-      <section className="py-32 bg-white">
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="grid lg:grid-cols-2 gap-20 items-center mb-32">
             <div>

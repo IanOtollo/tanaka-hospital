@@ -97,7 +97,7 @@ export default function Footer() {
             <Link href="/terms" className="hover:text-white transition-colors">Terms of Use</Link>
           </div>
           <div className="flex items-center gap-4 opacity-50">
-            <span className="text-[10px] border border-gray-700 px-2 py-1 rounded">NHIF ACCREDITED</span>
+            <span className="text-[10px] border border-gray-700 px-2 py-1 rounded">SHA/SHIF ACCREDITED</span>
             <span className="text-[10px] border border-gray-700 px-2 py-1 rounded">LEVEL 4 HOSPITAL</span>
           </div>
         </div>

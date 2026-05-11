@@ -1,41 +1,46 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
+import PageHeader from "@/components/layout/PageHeader";
 
 export default function AboutPage() {
   return (
     <div className="pt-24">
-      {/* Page Header */}
-      <section className="bg-primary py-32 text-white relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10">
-          <div className="w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
-        </div>
-        <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
-          <div className="flex items-center gap-2 text-accent mb-6">
-            <div className="w-10 h-[1px] bg-accent" />
-            <span className="uppercase tracking-[0.2em] text-xs font-bold">ABOUT TANAKA</span>
-          </div>
-          <h1 className="text-5xl md:text-7xl font-playfair mb-8">Our Legacy of Care</h1>
-          <p className="text-white/70 text-xl max-w-2xl leading-relaxed">
-            Serving the Busia community with dedication, clinical expertise, and compassion since 1995.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        label="About Tanaka"
+        title="Our Legacy of Care"
+        subtitle="Serving the Busia community with dedication, clinical expertise, and compassion since 1995."
+        image="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=1920&auto=format&fit=crop"
+      />
 
       {/* Narrative Section */}
-      <section className="py-32 bg-white">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
+      <section className="py-32 bg-white relative overflow-hidden">
+        <div className="absolute inset-0 z-0 opacity-[0.03]">
+          <Image 
+            src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?q=80&w=2070&auto=format&fit=crop" 
+            alt="Medical background"
+            fill
+            className="object-cover"
+          />
+        </div>
+        <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
-            <div className="relative aspect-square">
-              <Image
-                src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop"
-                alt="Tanaka Nursing Home History"
-                fill
-                className="object-cover"
-              />
-              <div className="absolute -bottom-10 -right-10 bg-accent p-12 hidden md:block">
-                <p className="text-4xl font-playfair font-bold text-near-black mb-1">30+</p>
-                <p className="text-xs uppercase tracking-widest font-bold text-near-black/60">Years of Service</p>
+            <div className="relative">
+              <div className="relative aspect-[4/5] shadow-2xl overflow-hidden rounded-sm">
+                <Image
+                  src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop"
+                  alt="Tanaka Nursing Home Facility"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-10 -right-10 w-2/3 aspect-square shadow-2xl overflow-hidden rounded-sm border-8 border-white hidden md:block">
+                <Image
+                  src="https://images.unsplash.com/photo-1559839734-2b71f1536753?q=80&w=2070&auto=format&fit=crop"
+                  alt="Our Clinical Team"
+                  fill
+                  className="object-cover"
+                />
               </div>
             </div>
             <div className="space-y-8">
@@ -43,10 +48,7 @@ export default function AboutPage() {
               <p className="text-near-black/70 leading-relaxed text-lg">
                 Tanaka Nursing Home was established in 1995 with a single vision: to provide high-quality, accessible healthcare to the residents of Busia and the wider East African region. Over three decades, we have evolved from a modest clinic into a fully-fledged Level 4 accredited private hospital.
               </p>
-              <p className="text-near-black/70 leading-relaxed">
-                Located strategically opposite the Busia Airstrip along the Busia-Kisumu Road, our facility serves as a vital healthcare hub not just for Kenyans, but also for international patients crossing from neighboring Uganda. We pride ourselves on our state-of-the-art diagnostic equipment, our 24-hour pharmacy, and our team of dedicated medical professionals.
-              </p>
-              <div className="grid sm:grid-cols-2 gap-4 pt-4">
+              <div className="grid sm:grid-cols-2 gap-6 pt-4">
                 {[
                   "Level 4 Accredited",
                   "24/7 Emergency Care",
@@ -55,9 +57,9 @@ export default function AboutPage() {
                   "Full Diagnostic Lab",
                   "100+ Inpatient Beds"
                 ].map((item, i) => (
-                  <div key={i} className="flex items-center gap-3">
+                  <div key={i} className="flex items-center gap-3 bg-secondary/30 p-4 rounded-sm border border-gray-100">
                     <CheckCircle2 className="w-5 h-5 text-primary" />
-                    <span className="text-sm font-medium text-near-black/80">{item}</span>
+                    <span className="text-sm font-bold text-near-black/80">{item}</span>
                   </div>
                 ))}
               </div>
